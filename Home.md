@@ -6,10 +6,13 @@ This framework works in Windows environment written on C# and supports C# buildi
 
 Awesome Framework includes three main parts: 
 
-1 Runner. This is awesome.exe file takes scenarios list as parameter, reads them and launches building blocks from your libraries by order defined in your scenario XML file. 
+1 Runner. 
+This is awesome.exe file takes scenarios list as parameter, reads them and launches building blocks from your libraries by order defined in your scenario XML file. 
 
-2 Reporter. This module responsible for console execution output and for execution result report file. 
+2 Reporter. 
+This module responsible for console execution output and for execution result report file. 
 
-3 Awesome Composer This UI allows to your Manual QA team to build automatic scenarios without any installed programming environment (IDE) and without any programming experience, just by drag and drop operation. Also it allows to run scenario immediately.
+3 Awesome Composer.
+This UI allows to your Manual QA team to build automatic scenarios without any installed programming environment (IDE) and without any programming experience, just by drag and drop operation. Also it allows to run scenario immediately.
 
 
