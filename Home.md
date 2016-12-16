@@ -6,7 +6,7 @@ This FREE and open source framework allows you to create automatic tests for you
 
 This framework works in Windows environment written on C# and supports C# building blocks coding. You may use any other libraries and frameworks for your tests with this Awesome QA Automation Framework like Selenium WebDriver, CodedUI, AutoIT, Winium and all others.
 
-Awesome Framework includes three main parts: 
+Awesome Framework includes five main parts: 
 
 **1 Runner.**
 
