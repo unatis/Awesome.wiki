@@ -41,7 +41,7 @@ This your own set of libraries contain your building blocks/functions/activities
 
 4 Defining local scenario variables with scenario scope of vision 
 
-5 Using If/Else construction in scenario logic
+5 Using If/Else construction in scenario layer
 
 6 Skipping execution of test blocks in case of previously failed (saves execution time)
 
