@@ -1,4 +1,4 @@
-Welcome to Awesome QA Automation Framework C#. 
+Welcome to Awesome QA Automation Framework C#. > 
 This FREE and open source framework allows you to create automatic tests for your software by using the approach of separating layers. Bottom layer is C# code that does verification (building blocks/functions) and upper layer of scenarios/test cases that totally independent from your code. Such way allows you to escape from hard coded tests cases/scenarios and brings your automation to more agile, fast responding and low cost supporting level.
 
 This framework works in Windows environment written on C# and supports C# building blocks coding. You may use any other libraries and frameworks for your tests with this Awesome QA Automation Framework like Selenium WebDriver, CodedUI, AutoIT, Winium and all others.
